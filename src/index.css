@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Set global background to black and text to white */
+html, body, #root {
+	min-height: 100vh;
+	margin: 0;
+	padding: 0;
+	background-color: #000;
+	color: #fff;
+}
+
